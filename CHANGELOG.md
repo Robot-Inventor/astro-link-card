@@ -1,5 +1,11 @@
 # astro-link-card
 
+## 6.0.2
+
+### Patch Changes
+
+- [#479](https://github.com/Robot-Inventor/astro-link-card/pull/479) [`0cf3056`](https://github.com/Robot-Inventor/astro-link-card/commit/0cf3056cfa5feacdc96dc2d6f408c7f2c0015a70) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency rehype-og-card to ^4.0.10
+
 ## 6.0.1
 
 ### Patch Changes
