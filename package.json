@@ -31,10 +31,10 @@
     "provenance": true
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsrs",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "lint": "oxlint src",
+    "lint": "oxlint --type-check src",
     "version": "npm run build && git add .",
     "ci:version": "changeset version && npm run version",
     "ci:publish": "npm run build && changeset publish"
@@ -50,7 +50,7 @@
     "astro": "^7.0.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.83.0",
-    "typescript": "^7.0.0"
+    "tsrs": "^7.1.0-rc.4"
   },
   "peerDependencies": {
     "astro": "^7.0.0"
