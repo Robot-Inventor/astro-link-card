@@ -49,7 +49,7 @@
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "astro": "^7.5.2",
     "knip": "^6.56.2",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.98.0",
     "tsrs": "^7.1.0"
   },
