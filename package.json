@@ -45,7 +45,7 @@
   "devDependencies": {
     "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.2.0",
-    "@robot-inventor/oxlint-config": "^2.2.2",
+    "@robot-inventor/oxlint-config": "^2.2.3",
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "astro": "^7.5.5",
     "knip": "^6.59.0",
