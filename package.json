@@ -47,13 +47,13 @@
     "@changesets/cli": "^3.2.0",
     "@robot-inventor/oxlint-config": "^2.2.2",
     "@robot-inventor/tsconfig-base": "^7.2.0",
-    "astro": "^7.5.5",
+    "astro": "^7.5.8",
     "knip": "^6.59.0",
     "oxfmt": "^0.85.0",
     "oxlint": "^1.100.0",
     "tsrs": "^7.1.1"
   },
   "peerDependencies": {
-    "astro": "^7.5.5"
+    "astro": "^7.5.8"
   }
 }
